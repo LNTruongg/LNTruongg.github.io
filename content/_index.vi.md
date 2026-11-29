@@ -31,7 +31,7 @@ Tôi là **Lê Nhật Trường**, sinh viên ngành **AI** tại **FPT Universi
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Thời gian thực tập:** 14/09/2026 – 05/12/2026
+&emsp; **Thời gian thực tập:** 14/09/2026 – 30/11/2026
 
 <div style="text-align: center; margin: 2rem auto;">
   <img src="/images/avatar.png" alt="Lê Nhật Trường" style="max-width: 580px; width: 100%; height: auto; margin: 0 auto; display: block; border-radius: 6px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);" />

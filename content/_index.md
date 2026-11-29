@@ -31,7 +31,7 @@ I am **Le Nhat Truong**, an **AI** student at **FPT University**. I am currently
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 14/09/2026 to 05/12/2026
+&emsp; **Internship Duration:** From 14/09/2026 to 30/11/2026
 
 <div style="text-align: center; margin: 2rem auto;">
   <img src="/images/avatar.png" alt="Lê Nhật Trường" style="max-width: 580px; width: 100%; height: auto; margin: 0 auto; display: block; border-radius: 6px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);" />
