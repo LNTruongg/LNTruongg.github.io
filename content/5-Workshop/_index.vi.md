@@ -18,9 +18,13 @@ Các bước kết hợp AWS Management Console, AWS CLI và Systems Manager. Th
 
 #### Nội dung
 
-1. [Tổng quan về Workshop](5.1-Workshop-overview/)
-2. [Chuẩn bị](5.2-Prerequisite/)
-3. [Thiết lập cơ sở hạ tầng AWS](5.3-Infrastructure/)
-4. [Triển khai ứng dụng](5.4-Deployment/)
-5. [Kiểm thử, giám sát và chi phí](5.5-Testing-Monitoring-Cost/)
-6. [Dọn dẹp tài nguyên](5.6-Cleanup/)
+### Contents
+
+- [5.1. Tổng quan Workshop](5.1-Workshop-overview/)
+- [5.2. Các bước chuẩn bị](5.2-Prerequisite/)
+- [5.3. Thiết lập hạ tầng AWS](5.3-Infrastructure/)
+- [5.4. Triển khai ứng dụng](5.4-Deployment/)
+- [5.5. Kiểm thử, giám sát và chi phí](5.5-Testing-Monitoring-Cost/)
+- [5.6. Dọn dẹp tài nguyên](5.6-Cleanup/)
+- [5.7. Minh chứng sản phẩm thực tế](5.7-Live-Demo/)
+- [5.8. Định hướng phát triển](5.8-Future-Enhancements/)

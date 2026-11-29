@@ -18,9 +18,13 @@ The steps use AWS Management Console, AWS CLI and Systems Manager. Follow them f
 
 #### Contents
 
-1. [Workshop overview](5.1-Workshop-overview/)
-2. [Prerequisites](5.2-Prerequisite/)
-3. [Set up AWS infrastructure](5.3-Infrastructure/)
-4. [Deploy the application](5.4-Deployment/)
-5. [Testing, monitoring and cost](5.5-Testing-Monitoring-Cost/)
-6. [Clean up resources](5.6-Cleanup/)
+### Contents
+
+- [5.1. Workshop overview](5.1-Workshop-overview/)
+- [5.2. Prerequisites](5.2-Prerequisite/)
+- [5.3. Set up AWS infrastructure](5.3-Infrastructure/)
+- [5.4. Deploy the application](5.4-Deployment/)
+- [5.5. Testing, monitoring and cost](5.5-Testing-Monitoring-Cost/)
+- [5.6. Clean up resources](5.6-Cleanup/)
+- [5.7. Live Demo](5.7-Live-Demo/)
+- [5.8. Future Enhancements](5.8-Future-Enhancements/)
