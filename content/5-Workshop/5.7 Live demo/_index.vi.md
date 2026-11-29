@@ -15,7 +15,7 @@ CoupleLife AI được triển khai trên hạ tầng AWS Multi-AZ tại Region 
 |---|---|
 | Website CoupleLife AI | [Truy cập ứng dụng](https://d2e5dd7odfq09h.cloudfront.net/) |
 | Video Demo | [Xem trên YouTube](https://youtu.be/PHCZ3AdHt4U) |
-| GitHub Source Code | [CoupleLife AI Repository](https://github.com/LNTruongg/CoupleLife-AI) |
+| GitHub Source Code | [CoupleLife AI Repository](https://github.com/LNTruongg/CoupleLife_AI) |
 | Dự toán chi phí AWS | [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=01ec0aee30504f4a008d08d0db765ffb13d06485) |
 
 ### 5.7.2. Video Demo sản phẩm

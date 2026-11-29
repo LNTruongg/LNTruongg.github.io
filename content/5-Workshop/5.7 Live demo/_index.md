@@ -14,7 +14,7 @@ CoupleLife AI is deployed on AWS Multi-AZ infrastructure in the Singapore Region
 |---|---|
 | CoupleLife AI Website | [Access the application](https://d2e5dd7odfq09h.cloudfront.net/) |
 | Demo Video | [Watch on YouTube](https://youtu.be/PHCZ3AdHt4U) |
-| GitHub Source Code | [CoupleLife AI Repository](https://github.com/LNTruongg/CoupleLife-AI) |
+| GitHub Source Code | [CoupleLife AI Repository](https://github.com/LNTruongg/CoupleLife_AI) |
 | AWS Cost Estimate | [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=01ec0aee30504f4a008d08d0db765ffb13d06485) |
 
 ### 5.7.2. Product Demo Video
