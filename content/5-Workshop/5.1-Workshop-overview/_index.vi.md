@@ -10,6 +10,7 @@ pre: " <b> 5.1. </b> "
 
 Ứng dụng được chia thành frontend, tầng xử lý nghiệp vụ và AI, cùng tầng dữ liệu. Backend FastAPI cung cấp API xác thực, địa điểm và lịch trình trên cổng `8080`. AI Service chạy cổng `8000` trong Docker network `couplelife-net`; chỉ Backend gọi dịch vụ này qua mạng nội bộ container.
 
+![Kiến trúc triển khai CoupleLife AI trên AWS](./image_5.1/architecture.png)
 Luồng xử lý của ứng dụng:
 
 ```text
@@ -59,4 +60,3 @@ EC2 t3.small chạy hai container trên mỗi máy; ASG duy trì hai bản sao v
 | Cost Optimization | Dự toán 14 ngày, budget alerts, S3 Gateway Endpoint, không mua domain |
 | Sustainability | Chọn máy phù hợp workload, dùng chung host cho hai container và giải phóng tài nguyên khi không còn sử dụng |
 
-Tham khảo [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) để đánh giá các quyết định thiết kế.

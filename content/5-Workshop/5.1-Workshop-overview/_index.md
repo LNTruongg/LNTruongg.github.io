@@ -10,6 +10,8 @@ pre: " <b> 5.1. </b> "
 
 The application is divided into a frontend, an application/AI tier and a data tier. The FastAPI backend exposes authentication, place and itinerary APIs on port `8080`. The AI service runs on port `8000` in the `couplelife-net` Docker network; the backend calls it internally rather than exposing it directly.
 
+![CoupleLife AI AWS Deployment Architecture](./image_5.1/architecture.png)
+
 The application request flow is shown below:
 
 ```text
@@ -59,4 +61,3 @@ EC2 t3.small hosts two containers per instance; ASG maintains two replicas and A
 | Cost Optimization | 14-day estimate, budget alerts, S3 Gateway Endpoint, no purchased domain |
 | Sustainability | Right-sized compute, two containers per host, resource removal when no longer needed |
 
-See the [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) for guidance on evaluating these design choices.
