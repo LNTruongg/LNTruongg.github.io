@@ -13,19 +13,25 @@ I am **Le Nhat Truong**, an **AI** student at **FPT University**. I am currently
 
 ### Personal Information
 
-&emsp; **Full Name:** Le Nhat Truong
+&emsp; **Full Name:** Lê Nhật Trường
 
-&emsp; **University:** FPT University
+&emsp; **Student ID:** SE190970
 
-&emsp; **Major:**(Artificial Intelligence) AI 
+&emsp; **Phone Number:** 0373022785
 
 &emsp; **Email:** [lenhattruongbt71@gmail.com](mailto:lenhattruongbt71@gmail.com)
 
-&emsp; **GitHub:** [github.com/LNTruongg](https://github.com/LNTruongg)
+&emsp; **University:** FPT University
 
-&emsp; **Program:** First Cloud Journey
+&emsp; **Major:** Artificial Intelligence (AI)
 
-&emsp; **Learning Period:** September 14, 2026 – December 5, 2026
+&emsp; **Class:** WeLoveAWS
+
+&emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
+
+&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+
+&emsp; **Internship Duration:** From 14/09/2026 to 05/12/2026
 
 <div style="text-align: center; margin: 2rem auto;">
   <img src="/images/avatar.png" alt="Lê Nhật Trường" style="max-width: 580px; width: 100%; height: auto; margin: 0 auto; display: block; border-radius: 6px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);" />

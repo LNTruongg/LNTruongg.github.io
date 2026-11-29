@@ -15,17 +15,23 @@ Tôi là **Lê Nhật Trường**, sinh viên ngành **AI** tại **FPT Universi
 
 &emsp; **Họ và tên:** Lê Nhật Trường
 
-&emsp; **Trường:** FPT University
+&emsp; **Mã số sinh viên:** SE190970
 
-&emsp; **Ngành:** AI  
+&emsp; **Số điện thoại:** 0373022785
 
 &emsp; **Email:** [lenhattruongbt71@gmail.com](mailto:lenhattruongbt71@gmail.com)
 
-&emsp; **GitHub:** [github.com/LNTruongg](https://github.com/LNTruongg)
+&emsp; **Trường:** FPT University
 
-&emsp; **Chương trình:** First Cloud Journey
+&emsp; **Ngành:** Artificial Intelligence (AI)
 
-&emsp; **Thời gian học:** 14/09/2026 – 05/12/2026
+&emsp; **Lớp:** WeLoveAWS
+
+&emsp; **Công ty thực tập:** Amazon Web Services Viet Nam Company Limited
+
+&emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
+
+&emsp; **Thời gian thực tập:** 14/09/2026 – 05/12/2026
 
 <div style="text-align: center; margin: 2rem auto;">
   <img src="/images/avatar.png" alt="Lê Nhật Trường" style="max-width: 580px; width: 100%; height: auto; margin: 0 auto; display: block; border-radius: 6px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);" />
