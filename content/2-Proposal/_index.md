@@ -54,7 +54,7 @@ In the long term, the system can expand its location data to other regions, intr
 
 The system uses a three-tier VPC architecture consisting of Public, Private Application, and Private Database layers, with six subnets across two Availability Zones in the Singapore Region (`ap-southeast-1`).
 
-![CoupleLife AI AWS Architecture](./image/couplelife-aws-architecture.png)
+![CoupleLife AI AWS Architecture](./image/architecture.png)
 
 | Architecture Layer | Services and Responsibilities |
 |---|---|

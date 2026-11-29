@@ -51,7 +51,7 @@ Về lâu dài, hệ thống có thể mở rộng dữ liệu sang các khu v�
 
 Hệ thống sử dụng VPC ba tầng (Public, Private App và Private DB), gồm sáu subnet trên hai Availability Zones tại Singapore (ap-southeast-1).
 
-![Kiến trúc AWS của CoupleLife AI](./image/couplelife-aws-architecture.png)
+![Kiến trúc AWS của CoupleLife AI](./image/architecture.png)
 
 | Lớp kiến trúc | Dịch vụ và vai trò |
 |---|---|
