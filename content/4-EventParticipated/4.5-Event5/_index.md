@@ -142,7 +142,10 @@ Although there are still technical concepts I need to explore further, the event
 
 ### 8. Event Photos
 
-<!-- Add actual event photos here once their file paths are available. -->
+![](picture_event_5/1.png)
+![](picture_event_5/2.png)
+![](picture_event_5/3.png)
+![](picture_event_5/4.png)
 
 ### Conclusion
 
