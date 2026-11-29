@@ -1,3 +1,4 @@
+
 ---
 title: "Worklog Tuần 11"
 date: 2026-11-23
@@ -9,40 +10,49 @@ pre: " <b> 1.11. </b> "
 ### Mục tiêu tuần 11:
 
 - Tìm hiểu AWS Elastic Beanstalk và cách triển khai ứng dụng web.
-- Làm quen với Docker, Amazon ECR và Amazon ECS.
-- Hiểu các thành phần cơ bản của ECS và chi phí sử dụng.
-- Làm dự án LoveSpot: rà soát bản triển khai AWS, sơ đồ kiến trúc và video demo.
-- Kiểm tra chức năng gợi ý địa điểm, tạo lịch trình và kết nối giữa các thành phần.
+- Tìm hiểu Docker, Amazon ECR và Amazon ECS.
+- Hoàn thiện các chức năng chính của dự án CoupleLife AI.
+- Thiết kế kiến trúc AWS, lập dự toán và triển khai hệ thống.
+- Hoàn thiện CI/CD, kiểm thử ứng dụng và theo dõi chi phí vận hành.
+- Hoàn thiện tài liệu Proposal và Workshop.
 
 ### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tìm hiểu Elastic Beanstalk, Application, Environment, Platform và chi phí các tài nguyên được sử dụng. | 23/11/2026 | 23/11/2026 | [AWS Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html), [Elastic Beanstalk Concepts](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/concepts.html) |
-| 3 | Tìm hiểu Docker Image, Container, Amazon ECR và ECS. Đọc về Cluster, Task Definition, Service và Fargate; không tạo tài nguyên thử nghiệm. | 24/11/2026 | 24/11/2026 | [Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html), [Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) |
-| 4 | **Làm dự án:** Rà soát hệ thống LoveSpot đã deploy lên AWS. Đối chiếu sơ đồ kiến trúc draw.io với các dịch vụ thực tế đang sử dụng. | 25/11/2026 | 25/11/2026 | Source code, tài khoản AWS và sơ đồ kiến trúc LoveSpot |
-| 5 | **Làm dự án:** Kiểm tra lại video demo đã quay và ghi chú các bước sử dụng ứng dụng để đưa vào tài liệu Workshop. | 26/11/2026 | 26/11/2026 | Video demo và tài liệu dự án |
-| 6 | **Làm dự án:** Kiểm thử kết nối giữa Frontend, Backend và hệ thống gợi ý trên bản deploy. Kiểm tra kết quả địa điểm và lịch trình. | 27/11/2026 | 27/11/2026 | Source code và các tình huống kiểm thử LoveSpot |
-| 7 | **Làm dự án:** Tổng hợp tài liệu triển khai, kiểm tra thông tin giám sát và ước tính chi phí AWS. Ghi lại các lỗi còn cần sửa. | 28/11/2026 | 28/11/2026 | Tài liệu Workshop, [AWS Pricing](https://aws.amazon.com/pricing/), [CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html) |
+| 2 | Tìm hiểu Elastic Beanstalk, Application, Environment và Platform. Kiểm tra mã nguồn và tình trạng triển khai của dự án LoveSpot. | 23/11/2026 | 23/11/2026 | [AWS Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html), Source code |
+| 3 | Tìm hiểu Docker Image, Container, Amazon ECR, ECS, Cluster, Task Definition, Service và Fargate. | 24/11/2026 | 24/11/2026 | [Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html), [Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) |
+| 4 | **Làm dự án:** Hoàn thiện phiên bản CoupleLife AI, cấu hình AI Service, cải thiện giao diện và kiểm tra chức năng đề xuất địa điểm, lập lịch trình. | 25/11/2026 | 25/11/2026 | Source code CoupleLife AI, Groq API, OSRM |
+| 5 | **Làm dự án:** Rà soát và điều chỉnh kiến trúc AWS. Xác định các dịch vụ cần sử dụng, cấu hình mạng, máy chủ và cơ sở dữ liệu. | 26/11/2026 | 26/11/2026 | Draw.io, tài liệu kiến trúc AWS |
+| 6 | **Làm dự án:** Kiểm tra và dọn dẹp tài nguyên AWS cũ, lập dự toán chi phí, cấu hình ngân sách và triển khai hạ tầng CoupleLife AI trên AWS. | 27/11/2026 | 27/11/2026 | [AWS Pricing Calculator](https://calculator.aws/), AWS Management Console |
+| 7 | **Làm dự án:** Hoàn thiện CI/CD bằng GitHub Actions, cấu hình Gmail SMTP trong Secrets Manager, triển khai phiên bản mới và kiểm tra trạng thái hệ thống. | 28/11/2026 | 28/11/2026 | GitHub Actions, AWS Secrets Manager, CloudWatch |
+| CN | **Làm dự án:** Kiểm thử chức năng quên mật khẩu bằng email OTP, rà soát sơ đồ kiến trúc, hoàn thiện Proposal, Workshop và tài liệu tổng hợp dự án. | 29/11/2026 | 29/11/2026 | Website CoupleLife AI, Draw.io, tài liệu Workshop |
 
 ### Kết quả tuần 11:
 
 **Kiến thức AWS:**
 
-- Hiểu Elastic Beanstalk hỗ trợ triển khai ứng dụng nhưng tài nguyên AWS bên dưới vẫn có thể tính phí.
-- Phân biệt Docker Image và Container.
-- Biết ECR dùng để lưu trữ Image, còn ECS dùng để chạy và quản lý Container.
-- Tìm hiểu Cluster, Task Definition, Service và Fargate.
+- Phân biệt Docker Image và Container, hiểu vai trò của Amazon ECR và Amazon ECS.
+- Hiểu cách tổ chức VPC, Public Subnet, Private Subnet và NAT Gateway.
+- Nắm được cách kết hợp ALB, Auto Scaling Group và RDS Multi-AZ để nâng cao tính sẵn sàng của hệ thống.
+- Hiểu cơ chế xác thực OIDC giữa GitHub Actions và AWS.
+- Biết cách lập dự toán, theo dõi chi phí và thiết lập cảnh báo ngân sách.
 
-**Hoạt động dự án LoveSpot:**
+**Hoạt động dự án CoupleLife AI:**
 
-- Đã triển khai LoveSpot lên AWS và hoàn thành sơ đồ kiến trúc hệ thống.
-- Đã quay video demo để giới thiệu cách sử dụng ứng dụng.
-- Tiếp tục rà soát luồng dữ liệu giữa Frontend, Backend và hệ thống gợi ý.
-- Chuẩn bị hoàn thiện tài liệu Workshop, kiểm thử bản deploy và kiểm tra chi phí.
+- Hoàn thiện và triển khai ứng dụng trên AWS tại Region Singapore.
+- Triển khai hai EC2 trên hai Availability Zones, sử dụng ALB và RDS PostgreSQL Multi-AZ.
+- Phân phối giao diện thông qua Amazon S3 và CloudFront.
+- Hoàn thiện quy trình CI/CD tự động bằng GitHub Actions.
+- Cấu hình Gmail SMTP và kiểm thử gửi mã OTP khôi phục mật khẩu.
+- Hoàn thiện sơ đồ kiến trúc AWS và tài liệu hướng dẫn triển khai.
+- Lập dự toán chi phí khoảng 103 USD cho 14 ngày vận hành.
+- Rà soát và hoàn thiện Proposal, Workshop và tài liệu tổng hợp dự án.
 
 **Khó khăn và hướng xử lý:**
 
-- Cần kiểm tra kết nối API và cấu hình môi trường để ứng dụng hoạt động ổn định sau khi deploy.
-- Sơ đồ kiến trúc phải khớp với các tài nguyên AWS thực tế.
-- Cần theo dõi chi phí và kiểm tra các tài nguyên không còn sử dụng.
+- Gặp lỗi xác thực OIDC, quyền truy cập AWS và cập nhật Docker Image trong quá trình chạy CI/CD. Tiến hành kiểm tra cấu hình, phân quyền IAM và điều chỉnh workflow triển khai.
+- Gặp khó khăn khi kiểm thử email OTP do địa chỉ email chưa đăng ký hoặc không hợp lệ. Kiểm tra lại tài khoản và sử dụng địa chỉ email thực tế.
+- Chi phí NAT Gateway chiếm tỷ trọng lớn trong tổng dự toán. Sử dụng S3 Gateway Endpoint và theo dõi chi phí thường xuyên để hạn chế phát sinh ngoài dự kiến.
+- Sơ đồ kiến trúc cần điều chỉnh nhiều lần để thống nhất với các dịch vụ AWS thực tế.
+- Cần duy trì việc giám sát hệ thống và dọn dẹp tài nguyên sau khi kết thúc thời gian vận hành.
