@@ -1,3 +1,4 @@
+
 ---
 title: "Sharing and Feedback"
 date: 2026-11-25
@@ -8,64 +9,84 @@ pre: " <b> 7. </b> "
 
 ### Introduction
 
-During the **First Cloud AI Journey (FCAJ)** program, I had opportunities to learn more about Cloud Computing, AWS services, and how technical knowledge can be applied to software development.
+Before joining the First Cloud AI Journey (FCAJ) program, I mainly learned about Cloud Computing through university courses and online resources. I did not have much experience deploying a complete application on AWS.
 
-Besides studying through documentation, I attended technology events and worked with my team on **LoveSpot**. These activities gave me more experience in learning new technologies and solving practical problems.
-
-Below are my thoughts and feedback about the program.
+During the program, I had the opportunity to explore AWS services, attend technology-sharing sessions, and work with my teammates on the CoupleLife_AI project. Below are some of my personal thoughts and feedback about the program.
 
 ### 1. Overall Evaluation
 
-I think FCAJ is a very useful program for students who want to learn about AWS and explore career opportunities in Cloud Computing.
+**Working and Learning Environment**
 
-The program introduces different topics, from basic services to databases, security, and application deployment.
+I found the learning environment at FCAJ quite comfortable. Everyone could actively explore new topics, discuss things they did not understand, and learn from other members. I liked that the program focused not only on theory but also gave students the opportunity to build their own products. This helped me better understand what I had learned instead of simply memorizing how to use individual AWS services.
 
-What I find valuable is that learning is not limited to theory. Participants also have opportunities to explore how their knowledge can be applied to projects.
+**Support from Mentors and the Admin Team**
 
-However, there are many topics to study within a relatively short period. Sometimes, I found it difficult to manage my time and understand each topic in depth.
+I appreciate the learning materials, guidance, and support provided by the FCAJ team. These resources helped me understand what I needed to learn and prepare at each stage of the program.
 
-### 2. Level of Satisfaction
+Being encouraged to explore and solve problems independently also helped me develop better self-learning habits. When I encountered problems during the project, I usually tried different approaches and discussed possible solutions with my teammates.
 
-Overall, I am **very satisfied with my experience in FCAJ**.
+**Relevance to My Academic Major**
 
-One thing I appreciate is that the program provides a clear learning direction, which helped me understand where to begin when studying AWS.
+The knowledge covered in the program was closely related to my academic major, especially programming, databases, and artificial intelligence.
 
-The technology events also introduced new perspectives on Cloud Computing and AI. Although I could not fully understand every topic immediately, the presentations gave me more subjects to explore.
+Previously, I mainly focused on developing application features. After joining FCAJ, I realized that running a product in a real-world environment also requires consideration of infrastructure, security, scalability, and operational costs.
 
-I also value the opportunity to connect what I learned with a team project. While working on LoveSpot, I explored venue data, recommendation systems, and AWS deployment architecture.
+**Learning and Skill Development Opportunities**
+
+During the program, I had the chance to work with several technologies and services that I had not used in practice before, such as Amazon EC2, RDS, VPC, CloudFront, and AWS Secrets Manager.
+
+Working on a group project also helped me improve my ability to read technical documentation, identify the causes of system errors, manage source code, and collaborate with other team members.
+
+I feel that my ability to learn independently and solve problems has improved compared to when I first joined the program.
+
+**Culture and Team Spirit**
+
+During the development of CoupleLife AI, each team member had different responsibilities and strengths. When integrating different parts of the project, we encountered some difficulties because of differences in how each member developed and implemented features.
+
+Through discussions and adjustments, I gained a better understanding of the importance of agreeing on requirements, dividing tasks, and keeping team members updated on project progress.
+
+I believe this experience will be useful when working on software projects in the future.
+
+**Program Policies and Benefits**
+
+I appreciate that students are given access to AWS learning materials, opportunities to attend technology events, and hands-on experience through group projects.
+
+Having a weekly learning roadmap also made it easier for me to track my progress. However, participants still need to manage their time effectively to balance the program with their university studies.
+
+### 2. What I Found Most Satisfying
+
+What I found most satisfying was being able to work with my team to take an application from local development to AWS, where it could be accessed over the Internet.
+
+While deploying CoupleLife AI, our team faced several challenges related to network configuration, communication between services, CI/CD, and especially operational costs. Some problems required multiple rounds of checking and adjustment before we found a suitable solution. Seeing the application running on AWS made me realize how useful the knowledge I had gained throughout the program was.
+
+In addition, the technology-sharing sessions introduced me to many new topics in Cloud Computing and AI that I would like to explore further.
 
 ### 3. Areas for Improvement
 
-From my personal experience, FCAJ has provided a clear learning roadmap, useful reference materials, and activities that support participants throughout their AWS learning journey. The topics are organized in a way that helps me gradually move from basic concepts to more advanced knowledge.
+Overall, I am quite satisfied with how the program is organized and the content it provides. If possible, I would like to see more sessions covering common errors when deploying applications on AWS, cost management, and practical experience in designing cloud architectures.
 
-At the moment, I do not have any specific changes to suggest. I hope the program will continue its knowledge-sharing sessions, practical learning activities, and opportunities for community engagement.
-
-I also hope FCAJ will continue to grow and provide valuable learning opportunities for more students who are interested in technology.
+For students who are new to Cloud Computing, these topics can sometimes be difficult to understand through documentation alone without enough hands-on experience. I would also appreciate more opportunities for different teams to meet and share their projects, the challenges they faced, and how they solved them.
 
 ### 4. Would I Recommend FCAJ to My Friends?
 
-**Yes, I would recommend FCAJ to friends who are interested in Cloud Computing, AWS, or learning how applications are deployed in real environments.**
+I would recommend FCAJ to friends who are interested in AWS, Cloud Computing, AI, or learning how to deploy a real-world application.
 
-I believe the program is suitable for students who want a starting point for learning AWS while exploring technologies used in software development.
+In my opinion, the program gives students a good opportunity to explore topics that may not be covered in depth during university courses.
 
-However, I also think participants should be willing to study independently and search for additional information.
+However, I would also advise them to be prepared for independent learning and spend time practicing regularly. Simply reading documentation without directly using AWS services makes it difficult to fully understand how they work.
 
-Some Cloud concepts may be challenging without a basic understanding of programming and computer networking.
+### 5. Suggestions and Future Expectations
 
-For this reason, I would encourage my friends to prepare some foundational knowledge and practice regularly throughout the program.
+I hope FCAJ will continue organizing knowledge-sharing sessions, providing practical guidance, and creating opportunities for people with similar interests in technology to connect.
 
-### 5. Future Expectations
+After completing the program, I would like to learn more about Cloud Architecture, DevOps, security, system monitoring, and AWS cost optimization. If I have the opportunity, I would still like to participate in activities and events organized by the FCAJ community to keep my knowledge up to date and learn from people working in the industry.
 
-After participating in FCAJ, I would like to continue learning about Cloud architecture, security, system monitoring, and AWS cost optimization.
+For CoupleLife AI, I also hope to continue improving the quality of location recommendations, adding new features, and making the system more complete in the future.
 
-I also hope to have more opportunities to attend technical sessions and explore real projects so that I can better understand work in the Cloud Computing field.
+### 6. Additional Comments
 
-For LoveSpot, I plan to continue working with my team to improve the application and apply suitable knowledge gained from the program.
+My time at FCAJ was not always smooth. There were times when I struggled to understand technical documentation and manage costs while practicing on AWS. One of my biggest mistakes was forgetting to delete resources that I had created for testing. As a result, a large portion of my AWS credits was used up, and I had to create another account to work on the main project.
 
-### Conclusion
+However, these difficulties helped me realize that I still have many areas of knowledge and skills to improve. I also learned that studying technology is not just about knowing how to use a tool, but also about being able to explore, experiment, and solve problems in real-world situations.
 
-Looking back on my experience in **First Cloud AI Journey**, I believe it has been a valuable learning opportunity.
-
-The program helped me expand my AWS knowledge and understand more about developing real applications. At the same time, it showed me which skills I still need to improve, especially self-learning, time management, and problem-solving.
-
-I hope FCAJ will continue to grow and provide useful learning experiences for future participants.
+Finally, I would like to thank the mentors, the admin team, the FCAJ community, and my teammates for accompanying me throughout this journey. It is an experience that I truly value, and I hope to apply what I have learned to my future projects and career.
