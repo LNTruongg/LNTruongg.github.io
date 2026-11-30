@@ -1,69 +1,97 @@
 
 ---
-title: "Self-evaluation"
-date: 2026-11-25
+title: "Self-Evaluation"
+date: 2026-11-30
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-### Introduction
+### Internship Summary
 
-During my participation in the **First Cloud AI Journey (FCAJ)** program, I spent time learning about AWS services, practicing fundamental Cloud Computing concepts, and working with my team on the **LoveSpot** project.
+I joined the **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** program at Amazon Web Services Vietnam, starting on September 14, 2026. Over the past 11 weeks, I have spent time learning about AWS services, completing hands-on labs, and applying what I learned to the CoupleLife AI project with my team.
 
-Besides studying AWS, I had opportunities to work with data, explore how recommendation systems are built, test application features, and research cloud deployment architectures.
+As an Artificial Intelligence student at FPT University, I previously focused mainly on programming, data processing, and exploring AI models. By joining FCAJ, I had the opportunity to learn more about cloud infrastructure, resource management, security, and application deployment.
 
-This experience helped me improve my technical knowledge and better understand how to organize tasks within a software development project. However, I also recognized several areas where I still need to improve.
+During the development of CoupleLife AI, I participated in processing location data, developing the recommendation system, improving the user interface, designing the architecture, and deploying the application on AWS. I also learned how to build a CI/CD pipeline using GitHub Actions, monitor system health, and manage operational costs.
 
-Below is my self-evaluation based on eight criteria of the FCAJ program.
+Besides working on the project, I attended technology events and worked with my teammates to prepare technical blog posts. These activities helped me expand my knowledge and improve my ability to explain technical topics.
 
-### 1. Self-evaluation Table
+Throughout the program, I noticed improvements in my ability to learn independently, explore new technologies, and solve technical problems. However, I still have some areas to improve, particularly time management, AWS cost management, and system operation experience.
 
-| No. | Criteria | Good | Fair | Average | Comments |
-|---|---|:---:|:---:|:---:|---|
-| 1 | **Technical Knowledge** | ☐ | ✅ | ☐ | Gained a basic understanding of various AWS services, but still need more practical deployment experience. |
-| 2 | **Self-learning and Research** | ✅ | ☐ | ☐ | Actively searched for learning materials, explored new technologies, and investigated problems encountered during the learning process. |
-| 3 | **Initiative at Work** | ✅ | ☐ | ☐ | Took initiative in understanding requirements, preparing tasks, and proposing solutions when necessary. |
-| 4 | **Discipline and Compliance with Regulations** | ✅ | ☐ | ☐ | Followed the planned schedule and complied with office rules and regulations. |
-| 5 | **Communication Skills** | ☐ | ✅ | ☐ | Communicated with team members about tasks, but sometimes found it difficult to express ideas clearly. |
-| 6 | **Teamwork** | ☐ | ✅ | ☐ | Cooperated and communicated with team members during project development, but need to improve the frequency of progress updates. |
-| 7 | **Problem-solving Skills** | ✅ | ☐ | ☐ | Able to investigate errors and try different approaches to solving problems. |
-| 8 | **Workshop Contribution** | ✅ | ☐ | ☐ | Thoroughly researched AWS architecture and prepared materials related to LoveSpot. |
+Below is my self-evaluation of the knowledge, skills, and attitude I demonstrated during the internship.
 
-### 2. What I Did Well
+### 1. Self-Evaluation Table
 
-During my participation in FCAJ, I believe I made the most progress in self-learning and exploring new technologies.
+| No. | Criteria | Description | Good | Fair | Average |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| 1 | **Technical Knowledge and Skills** | Understand and apply AI, programming, and AWS knowledge to practical projects. | ☐ | ✅ | ☐ |
+| 2 | **Learning Ability** | Actively explore documentation, acquire new knowledge, and practice independently. | ✅ | ☐ | ☐ |
+| 3 | **Proactiveness** | Independently seek solutions when facing difficulties during learning and project development. | ✅ | ☐ | ☐ |
+| 4 | **Sense of Responsibility** | Take responsibility for assigned tasks and make an effort to complete them on time. | ✅ | ☐ | ☐ |
+| 5 | **Discipline** | Follow program rules, working hours, and office regulations. | ✅ | ☐ | ☐ |
+| 6 | **Willingness to Improve** | Accept feedback and make adjustments to improve areas of weakness. | ✅ | ☐ | ☐ |
+| 7 | **Communication** | Discuss tasks, present ideas, and share progress with team members. | ✅ | ☐ | ☐ |
+| 8 | **Teamwork** | Collaborate during application development, integration, and deployment. | ☐ | ✅ | ☐ |
+| 9 | **Professional Conduct** | Show respect for mentors, teammates, and the shared working environment. | ✅ | ☐ | ☐ |
+| 10 | **Problem-Solving Skills** | Identify causes, test solutions, and select appropriate approaches. | ✅ | ☐ | ☐ |
+| 11 | **Project Contributions** | Participate in application development, AWS deployment, and Workshop documentation. | ✅ | ☐ | ☐ |
+| 12 | **Overall Performance** | Overall assessment of knowledge, skills, and attitude throughout the internship. | ✅ | ☐ | ☐ |
 
-Initially, I mainly knew AWS through basic concepts. After studying services such as EC2, S3, VPC, RDS, Lambda, and others, I gained a clearer understanding of how an application can be deployed in the cloud.
+### 2. Personal Assessment
 
-While working on the LoveSpot project, I also had opportunities to take on more practical tasks, such as processing venue data, exploring recommendation systems, and checking application results.
+- **Technical Knowledge and Skills:** After 11 weeks at FCAJ, I have gained a better understanding of services such as IAM, VPC, EC2, S3, RDS, CloudFront, WAF, and CloudWatch. I also had the opportunity to combine my AI knowledge with AWS services to deploy a complete application. However, my experience in security and operating large-scale systems is still limited.
 
-In addition, preparing architecture diagrams and AWS-related documentation helped me learn how to choose appropriate services based on a project's requirements and costs.
+- **Independent Learning and Research:** When encountering a new technology or service, I usually read documentation, follow tutorials, and practice independently to understand how it works. During the project, I also spent considerable time researching location recommendation methods, semantic search, and itinerary optimization.
+
+- **Proactiveness:** I actively explore topics that I am unfamiliar with and try different approaches when encountering errors. In particular, while deploying CoupleLife AI on AWS, I learned more about network configuration, containerizing applications with Docker, and building a CI/CD pipeline.
+
+- **Sense of Responsibility:** I make an effort to complete my assigned tasks and review the results before moving on to the next step. When I discover an issue that could affect the product, I prioritize identifying and resolving its cause rather than ignoring it.
+
+- **Discipline and Compliance:** I make an effort to follow the program's rules and office regulations.
+
+- **Willingness to Improve:** During the project, there were several parts that I had to revise after realizing that my initial approach was not suitable. I see these adjustments as opportunities to better understand the problems and improve the quality of my work.
+
+- **Communication Skills:** I can discuss tasks and technical issues with my teammates. One of my strengths is being able to communicate my ideas in an understandable way and clearly present new ideas.
+
+- **Teamwork:** Each team member has different strengths and responsibilities. During application integration, we sometimes faced difficulties because we had not agreed on the same implementation approach. Through this experience, I realized the importance of regular communication and agreeing on requirements from the beginning.
+
+- **Professional Conduct:** I always try to show respect for mentors and teammates, listen to opinions that differ from my own, and approach discussions with the goal of solving problems together.
+
+- **Problem-Solving Skills:** I have become more familiar with checking logs, reading error messages, and reviewing individual components when the application encounters problems. This has helped me troubleshoot issues more effectively.
+
+- **Project and Workshop Contributions:** I participated in developing the AI Service and designing the entire frontend user interface. I also supported my team in processing location data, improving the user experience, deploying the system, and completing the Proposal and Workshop documentation. What I found most satisfying was being able to apply the knowledge I had learned directly to CoupleLife AI.
 
 ### 3. Areas for Improvement
 
-Despite the knowledge I have gained, there are still several areas where I need to improve:
+- **AWS Cost Management:** This was one of my biggest weaknesses during the early stages of the program. I once forgot to delete several resources after practicing, which resulted in a significant portion of my AWS credits being used up. From this mistake, I gained a better understanding of the importance of monitoring costs, setting budget alerts, and cleaning up resources after use.
 
-- **Practical AWS Skills:** I need more hands-on experience to better understand how to configure, connect, and troubleshoot AWS services.
-- **Time Management:** I need to organize my time more effectively between learning new concepts, working on projects, and writing reports.
-- **Communication Skills:** I need to practice presenting ideas clearly and concisely, as well as communicating proactively when facing difficulties.
-- **Problem-solving Mindset:** I need to analyze the root causes of problems before trying solutions, rather than spending too much time on approaches that may not be suitable.
-- **Technical Documentation:** I need to improve how I document implementation steps and testing results so that others can easily understand and follow them.
+- **Time Management:** I need to allocate my time more effectively between learning new concepts, developing the project, and writing documentation. I want to avoid spending too much time on a single problem and having to complete other tasks close to their deadlines.
+
+- **Reading Technical Documentation:** Some AWS documentation contains a lot of unfamiliar information and technical terms, which takes me time to understand. I need to improve my ability to read English technical documentation and focus on information directly related to the problem I am working on.
+
+- **Communication Skills:** I need to communicate earlier when facing difficulties and continue practicing how to explain technical problems in a way that others can easily understand.
+
+- **Analyzing and Selecting Solutions:** I need to clearly identify the causes and requirements before testing different solutions, rather than spending too much time making repeated changes without achieving clear results.
+
+- **Team Coordination:** Responsibilities, technical requirements, and deadlines should be agreed upon from the beginning to reduce difficulties when integrating different parts of the system.
+
+- **Deployment and Security Knowledge:** I would like to gain more hands-on experience with CI/CD, IAM permissions, sensitive information protection, system monitoring, and troubleshooting applications running on AWS.
 
 ### 4. Future Development Goals
 
-In the future, I want to continue strengthening my AWS knowledge through hands-on practice and real application deployments.
+After completing the FCAJ program, I would like to continue learning more about artificial intelligence, recommendation systems, and deploying AI applications on the cloud.
 
-I would also like to explore system design, data management, security, and cloud cost optimization in greater depth. I believe these areas are essential for pursuing a career in Cloud Computing.
+I have realized that building an AI model is only one part of developing a product. To make an application work in a real-world environment, I also need to understand data, system architecture, security, performance, and operational costs.
 
-For LoveSpot, I want to continue improving the recommendation system, testing application features, and learning more about operating applications on AWS.
+For CoupleLife AI, I would like to continue improving the quality of location recommendations, optimizing itinerary planning algorithms, and exploring methods to reduce system response times.
 
-Additionally, I will work on improving my teamwork, time management, and ability to explain technical concepts.
+Besides technical knowledge, I will also work on improving my communication skills, ability to read English documentation, time management, and teamwork to better prepare myself for my future career.
 
 ### Conclusion
 
-Looking back on my participation in the **First Cloud AI Journey** program, I realize that I have gained a great deal of new knowledge and had opportunities to apply some of it to a real project.
+Looking back on my 11 weeks in the First Cloud AI Journey program, I feel that I have learned many things that I previously had little opportunity to practice.
 
-Although I still have areas that need improvement, I see this experience as an opportunity to identify the skills I should continue developing.
+Starting from learning about individual AWS services, I was able to work with my team to design an architecture and deploy an application on the cloud. This process also helped me recognize my weaknesses, particularly in resource management, cost control, and work organization.
 
-I hope the knowledge and experience gained from the program will help me study more effectively and better prepare for future opportunities in Cloud Computing and software development.
+Although there are still areas that could be improved, I am quite satisfied with what I have achieved throughout the program. The experience I gained will serve as a foundation for my continued learning and development in Artificial Intelligence and Cloud Computing.
